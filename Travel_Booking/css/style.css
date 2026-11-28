@@ -1,0 +1,734 @@
+/*==================================
+        GOOGLE FONT
+==================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/*==================================
+        GLOBAL STYLES
+==================================*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f8f9fa;
+    color: #333;
+    overflow-x: hidden;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+section {
+    padding: 90px 0;
+}
+
+.container {
+    max-width: 1200px;
+}
+
+/*==================================
+        SECTION TITLE
+==================================*/
+
+.section-title {
+
+    text-align: center;
+
+    margin-bottom: 60px;
+
+}
+
+.section-title h2 {
+
+    font-size: 2.5rem;
+
+    font-weight: 700;
+
+    color: #0d6efd;
+
+}
+
+.section-title p {
+
+    color: #6c757d;
+
+    margin-top: 15px;
+
+}
+
+/*==================================
+        NAVBAR
+==================================*/
+
+.navbar {
+
+    background: linear-gradient(90deg, #0d6efd, #0096c7);
+
+    padding: 15px 0;
+
+    transition: .3s;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .15);
+
+}
+
+.navbar-brand {
+
+    font-size: 1.7rem;
+
+    font-weight: 700;
+
+}
+
+.navbar-brand i {
+
+    color: #ffc107;
+
+}
+
+.nav-link {
+
+    color: #fff !important;
+
+    margin-left: 20px;
+
+    font-weight: 500;
+
+    transition: .3s;
+
+}
+
+.nav-link:hover {
+
+    color: #ffc107 !important;
+
+}
+
+.navbar-toggler {
+
+    border: none;
+
+}
+
+
+/*==================================
+        HERO SECTION
+==================================*/
+
+.hero {
+
+    min-height: 100vh;
+
+    background: linear-gradient(rgba(0, 0, 0, .55), rgba(0, 0, 0, .55)),
+        url("../images/hero.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    display: flex;
+
+    align-items: center;
+
+    color: #fff;
+
+}
+
+.hero h1 {
+
+    font-size: 4rem;
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+}
+
+.hero p {
+
+    font-size: 1.2rem;
+
+    margin: 25px 0;
+
+}
+
+.hero-image {
+
+    animation: float 3s ease-in-out infinite;
+
+    max-width: 550px;
+
+}
+.hero-img{
+    height:100vh;
+    width:100%;
+    object-fit:cover;
+    filter:brightness(60%);
+}
+
+.carousel-caption{
+    bottom:25%;
+}
+
+.carousel-caption h1{
+    font-size:4rem;
+    font-weight:700;
+}
+
+.carousel-caption p{
+    font-size:1.3rem;
+    margin-bottom:20px;
+}
+
+@media(max-width:768px){
+
+    .hero-img{
+        height:70vh;
+    }
+
+    .carousel-caption{
+        bottom:15%;
+    }
+
+    .carousel-caption h1{
+        font-size:2rem;
+    }
+
+    .carousel-caption p{
+        font-size:1rem;
+    }
+}
+
+/*==================================
+        FLOAT ANIMATION
+==================================*/
+
+@keyframes float {
+
+    0% {
+
+        transform: translateY(0);
+
+    }
+
+    50% {
+
+        transform: translateY(-15px);
+
+    }
+
+    100% {
+
+        transform: translateY(0);
+
+    }
+
+}
+
+/*==================================
+        BUTTONS
+==================================*/
+
+.btn {
+
+    border-radius: 50px;
+
+    padding: 12px 28px;
+
+    transition: .3s;
+
+    font-weight: 600;
+
+}
+
+.btn:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 12px 20px rgba(0, 0, 0, .2);
+
+}
+
+.btn-warning {
+
+    color: #000;
+
+}
+
+/*==================================
+        CARDS
+==================================*/
+
+.card {
+
+    border: none;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    transition: .4s;
+
+}
+
+.card img {
+
+    height: 250px;
+
+    object-fit: cover;
+
+}
+
+.card:hover {
+
+    transform: translateY(-10px);
+
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .18);
+
+}
+
+.card-body {
+
+    padding: 25px;
+
+}
+
+.card h4 {
+
+    font-weight: 600;
+
+}
+
+.card p {
+
+    color: #6c757d;
+
+}
+
+/*==================================
+        WHY CHOOSE US
+==================================*/
+
+.card i {
+
+    transition: .3s;
+
+}
+
+.card:hover i {
+
+    transform: scale(1.2);
+
+}
+
+/*==================================
+        DESTINATION CARD
+==================================*/
+
+.destination-card img {
+
+    height: 260px;
+
+}
+
+.destination-card:hover {
+
+    transform: translateY(-12px);
+
+}
+
+/*==================================
+        PACKAGE SECTION
+==================================*/
+
+.package-card {
+    position: relative;
+}
+
+.package-card .badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: .85rem;
+    padding: 8px 12px;
+}
+
+.package-card ul {
+    padding-left: 0;
+}
+
+.package-card ul li {
+    list-style: none;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.package-card h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+/*==================================
+        TESTIMONIALS
+==================================*/
+
+.testimonial-card {
+    text-align: center;
+    padding: 30px;
+    border-radius: 20px;
+    background: #fff;
+    transition: .4s;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .08);
+}
+
+.testimonial-card:hover {
+    transform: translateY(-8px);
+}
+
+.testimonial-card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: auto;
+}
+
+.testimonial-card h5 {
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+.testimonial-card p {
+    margin-top: 15px;
+}
+
+/*==================================
+        NEWSLETTER
+==================================*/
+
+.newsletter {
+
+    background: linear-gradient(90deg, #0d6efd, #0096c7);
+
+}
+
+.newsletter h2 {
+
+    color: #fff;
+
+    font-weight: 700;
+
+}
+
+.newsletter p {
+
+    color: #f8f9fa;
+
+}
+
+.newsletter input {
+
+    border-radius: 50px;
+
+    padding: 15px;
+
+}
+
+.newsletter button {
+
+    border-radius: 50px;
+
+}
+
+/*==================================
+        BOOKING FORM
+==================================*/
+
+.booking-form {
+
+    background: #fff;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .1);
+
+}
+
+.booking-form .form-control,
+
+.booking-form .form-select {
+
+    border-radius: 12px;
+
+    padding: 12px;
+
+}
+
+.booking-form .form-control:focus,
+
+.booking-form .form-select:focus {
+
+    box-shadow: none;
+
+    border-color: #0d6efd;
+
+}
+
+/*==================================
+        ABOUT PAGE
+==================================*/
+
+.about-image {
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+}
+
+.about-image img {
+
+    height: 450px;
+
+    object-fit: cover;
+
+}
+
+.counter {
+
+    text-align: center;
+
+    padding: 25px;
+
+}
+
+.counter h2 {
+
+    color: #0d6efd;
+
+    font-size: 2.5rem;
+
+    font-weight: 700;
+
+}
+
+/*==================================
+        CONTACT PAGE
+==================================*/
+
+.contact-box {
+
+    background: #fff;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
+
+}
+
+.contact-box i {
+
+    color: #0d6efd;
+
+    font-size: 22px;
+
+    margin-right: 10px;
+
+}
+
+/*==================================
+        FOOTER
+==================================*/
+
+footer {
+
+    background: #212529;
+
+    color: #fff;
+
+    padding-top: 60px;
+
+}
+
+footer h3,
+
+footer h5 {
+
+    margin-bottom: 20px;
+
+    font-weight: 600;
+
+}
+
+footer p {
+
+    color: #ced4da;
+
+}
+
+footer ul {
+
+    padding-left: 0;
+
+}
+
+footer ul li {
+
+    list-style: none;
+
+    margin-bottom: 10px;
+
+}
+
+footer ul li a {
+
+    color: #ced4da;
+
+    transition: .3s;
+
+}
+
+footer ul li a:hover {
+
+    color: #ffc107;
+
+    padding-left: 5px;
+
+}
+
+footer i {
+
+    cursor: pointer;
+
+    transition: .3s;
+
+}
+
+footer i:hover {
+
+    color: #ffc107;
+
+    transform: scale(1.2);
+
+}
+
+footer hr {
+
+    border-color: #495057;
+
+}
+
+/*==================================
+        RESPONSIVE
+==================================*/
+
+@media(max-width:992px) {
+
+    .hero {
+
+        text-align: center;
+
+    }
+
+    .hero h1 {
+
+        font-size: 2.8rem;
+
+    }
+
+    .hero-image {
+
+        margin-top: 40px;
+
+        max-width: 400px;
+
+    }
+
+    section {
+
+        padding: 70px 0;
+
+    }
+
+}
+
+@media(max-width:768px) {
+
+    .hero {
+
+        min-height: 90vh;
+
+    }
+
+    .hero h1 {
+
+        font-size: 2.2rem;
+
+    }
+
+    .hero p {
+
+        font-size: 1rem;
+
+    }
+
+    .section-title h2 {
+
+        font-size: 2rem;
+
+    }
+
+    .card img {
+
+        height: 220px;
+
+    }
+
+    .about-image img {
+
+        height: 300px;
+
+    }
+
+    .booking-form {
+
+        padding: 25px;
+
+    }
+
+    footer {
+
+        text-align: center;
+
+    }
+
+    .nav-link {
+
+        margin-left: 0;
+
+        margin-top: 10px;
+
+    }
+
+}
